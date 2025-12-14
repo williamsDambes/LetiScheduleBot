@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: MyLETI_Schedule_Bot
+
+telegram:
+  botName: "Dambe_Leti_bot"
+  token: "${TELEGRAM_TOKEN}"
